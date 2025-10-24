@@ -24,7 +24,7 @@ Users should be able to:
 
 ### Screenshot
 
-![](.//blog-preview-card-main/assets/images/Screenshot_20251024-172421.png)
+![](.//blog-preview-card-main/images/Screenshot_20251024-172421.png)
 
 
 ### Links
