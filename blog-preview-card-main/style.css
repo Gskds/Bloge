@@ -30,6 +30,15 @@ body {
   margin-top: 1.2rem;
 }
 
+@font-face {
+  font-family: "Figtree";
+  src:
+    local("figtree"),
+    url("figtree-COLRv1.otf") format("opentype") tech(color-COLRv1),
+    url("figtree-outline.otf") format("opentype"),
+    url("figtree-outline.woff") format("woff")
+}
+
 body {
   background-color: hsl(47, 88%, 63%) ;
   font-family: "Figtree", sans-serif;
